@@ -1,2 +1,2 @@
 # Kurs-Python
-## Informacje o repo
+## Informacje o Pythonie
